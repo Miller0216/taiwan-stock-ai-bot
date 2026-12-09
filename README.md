@@ -1,2 +1,3 @@
 # taiwan-stock-ai-bot
-課堂作業
+AI生成式機器人期末報告
+
